@@ -58,7 +58,7 @@
     "express": "^4.22.1",
     "google-auth-library": "^6.0.6",
     "googleapis": "^52.1.0",
-    "ibm-watson": "^6.1.1",
+    "ibm-watson": "^12.2.0",
     "jsonwebtoken": "^9.0.3",
     "lowdb": "^1.0.0",
     "mkdirp": "^1.0.4",
@@ -69,6 +69,6 @@
     "wikijs": "^6.3.2"
   },
   "engines": {
-    "node": "14.17.5"
+    "node": ">=22"
   }
 }
